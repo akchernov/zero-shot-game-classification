@@ -1,0 +1,11 @@
+{
+  "source": "local_manifest_and_scores",
+  "seed": 42,
+  "calibration_games": 100,
+  "test_games": 400,
+  "target_precision": 0.8,
+  "min_calibration_tags": 20,
+  "bootstrap_draws": 1000,
+  "python": "3.12.16",
+  "manifest_sha256": "bc9c07f7c9012c7cec5db1c1c45724046c054adf5d3e1a3b90ea77201506aefe"
+}

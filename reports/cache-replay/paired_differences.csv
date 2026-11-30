@@ -1,0 +1,6 @@
+candidate,reference,metric,estimate,lower_95,upper_95,valid_draws
+qwen3vl_rr_all,popularity,r_at_3,0.2270476,0.193147,0.2586784,1000
+qwen3vl_rr_all,clip_large,r_at_3,0.1312976,0.1017318,0.1600082,1000
+qwen3vl_rr_all,jina_m0_all,r_at_3,0.02485714,-0.00304256,0.05207946,1000
+qwen3vl_rr_all,jina_m0_all,map,0.004006532,-0.02163079,0.03039725,1000
+vlm_qwen3vl2b,qwen3vl_rr_all,p_at_1,0.05,0.0075,0.095,1000

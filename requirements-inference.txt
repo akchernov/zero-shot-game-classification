@@ -1,0 +1,7 @@
+-r requirements.txt
+transformers==4.57.6
+peft==0.15.2
+einops==0.8.2
+timm==1.0.31
+sentencepiece==0.2.2
+protobuf==6.33.6

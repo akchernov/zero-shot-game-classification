@@ -1,0 +1,7 @@
+# Historical notebook evidence
+
+The original run listed 820 candidates, retained 818 game records after initial filters and evaluated the first 500 usable covers. The notebook records 100 calibration games, 400 test games and 13 evaluated configurations. The 400-game headline values were Recall@3 of 0.73 for the all-genre Qwen reranker, 0.50 for the genre-frequency baseline and 0.59 for CLIP. The Qwen Instruct list achieved Precision@1 of 0.82. These rounded values were recovered from the corresponding score caches on the same games and with the same fixed genre order.
+
+The original automatic tagging policy always emitted at least one tag and reported a best test micro precision of 0.78 at recall 0.31. The new evaluation allows abstention and reports a calibration policy when enough tags clear the target. New policy figures use this different decision rule. The archived VLM decision array includes an original frequency-based fallback for one of 500 games. Fresh inference leaves its generated list empty if no valid genres are returned.
+
+The original bootstrap reported marginal intervals per model. The new report estimates paired metric differences based on the same games. The archived T4 notebook timed the full Qwen reranker at approximately 0.57 s per cover and the VLM at 0.17 s per cover. Those measurements describe the original research environment and are unsuitable as production cost estimates.

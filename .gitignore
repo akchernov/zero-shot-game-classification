@@ -1,0 +1,10 @@
+/.venv/
+__pycache__/
+.pytest_cache/
+.env
+/runs/
+/data/private/
+*.private.csv
+*.npz
+*.safetensors
+*.pt
